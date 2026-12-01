@@ -1,0 +1,56 @@
+Voting Ballot Tally Counter Using Arrays
+
+1 Register candidate
+2 Cast ballot
+3 View tally
+4 Announce result
+0 Exit
+Choose an option: Candidate ID (positive number): Candidate name: Candidate registered successfully.
+
+1 Register candidate
+2 Cast ballot
+3 View tally
+4 Announce result
+0 Exit
+Choose an option: Candidate ID (positive number): Candidate name: Candidate registered successfully.
+
+1 Register candidate
+2 Cast ballot
+3 View tally
+4 Announce result
+0 Exit
+Choose an option: Voter ID (no spaces): Candidate ID: Ballot recorded successfully.
+
+1 Register candidate
+2 Cast ballot
+3 View tally
+4 Announce result
+0 Exit
+Choose an option: Voter ID (no spaces): Duplicate ballot blocked: this voter ID has already voted.
+
+1 Register candidate
+2 Cast ballot
+3 View tally
+4 Announce result
+0 Exit
+Choose an option: Voter ID (no spaces): Candidate ID: Ballot recorded successfully.
+
+1 Register candidate
+2 Cast ballot
+3 View tally
+4 Announce result
+0 Exit
+Choose an option: 
+Total valid ballots: 2
+
+ID	Name		Votes
+101	Asha            1
+102	Bala            1
+Result: tie at 1 vote(s) between: Asha  Bala  
+
+1 Register candidate
+2 Cast ballot
+3 View tally
+4 Announce result
+0 Exit
+Choose an option: Program closed.
