@@ -1,0 +1,14 @@
+name: Build C project
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Compile with GCC
+        run: gcc -std=c11 -Wall -Wextra -pedantic -Werror voting_ballot_counter.c -o ballot_counter
