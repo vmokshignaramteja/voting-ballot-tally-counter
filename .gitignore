@@ -1,0 +1,15 @@
+# Compiled binaries and object files
+*.exe
+*.o
+*.obj
+ballot_counter
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
