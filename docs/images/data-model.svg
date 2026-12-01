@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420">
+<defs><style>.t{font:700 25px Arial;fill:#18364b}.s{font:18px Arial;fill:#425466}.b{fill:#eef4f8;stroke:#8aa9bf;stroke-width:2;rx:16}</style></defs>
+<rect width="1100" height="420" fill="white"/><text class="t" x="550" y="45" text-anchor="middle">In-memory Array Data Model</text>
+<rect class="b" x="80" y="100" width="440" height="250"/><text class="t" x="300" y="145" text-anchor="middle">Candidate candidates[20]</text>
+<path d="M110 170 H490" stroke="#8aa9bf" stroke-width="2"/><text class="s" x="125" y="210">Each Candidate record:</text><text class="s" x="150" y="250">id : int</text><text class="s" x="150" y="285">name : char[50]</text><text class="s" x="150" y="320">votes : int</text>
+<rect class="b" x="590" y="100" width="430" height="250"/><text class="t" x="805" y="145" text-anchor="middle">char voterIds[100][20]</text>
+<path d="M620 170 H990" stroke="#8aa9bf" stroke-width="2"/><text class="s" x="640" y="210">Stores up to 100 voter IDs</text><text class="s" x="640" y="250">One ID per accepted ballot</text><text class="s" x="640" y="290">Linear search prevents repeat IDs</text>
+</svg>
